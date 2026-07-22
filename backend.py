@@ -9,7 +9,7 @@ from sklearn.cluster import KMeans
 from random import uniform, choice
 
 # Constants
-ORS_API_KEY = '5b3ce3597851110001cf624893643bae2b334efd89f4398bede6bfd5'  # Replace with your actual ORS key
+ORS_API_KEY =''  # Replace with your actual ORS key
 MAP_FOLDER = os.path.join("static", "maps")
 os.makedirs(MAP_FOLDER, exist_ok=True)
 
